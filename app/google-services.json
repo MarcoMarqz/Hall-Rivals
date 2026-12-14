@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1011427338440",
+    "project_id": "hall-rivals",
+    "storage_bucket": "hall-rivals.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011427338440:android:bd064767de72771914ddfd",
+        "android_client_info": {
+          "package_name": "edu.iu.luddy.hallrivals"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAd1jP0K2yuXwqzmNxQmEksN-iCln0DSEI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
